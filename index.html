@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6c5ce7">
+<title>AntiokhiaKids ✝️</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header id="topbar">
+    <div class="logo" onclick="go('home')">
+      <span class="logo-emoji">✝️</span>
+      <span class="logo-text">Antiokhia<span>Kids</span></span>
+    </div>
+    <button id="guru-key" class="oma-badge" title="Ruang Guru / Admin" onclick="renderGuru()">🔑</button>
+    <button id="oma-badge" class="oma-badge" title="Otak Kak Jiby — ketuk untuk memeriksa" onclick="renderOmaInfo()">🧠</button>
+  </header>
+
+  <div id="browserbar">
+    <button class="navbtn" id="b-back" title="Kembali" disabled>⬅️</button>
+    <button class="navbtn" id="b-fwd" title="Maju" disabled>➡️</button>
+    <button class="navbtn" id="b-reload" title="Muat ulang">🔄</button>
+    <button class="navbtn" id="b-home" title="Beranda">🏠</button>
+    <button class="addr" id="b-addr" title="Tempat aman — ketuk untuk cari cerita">
+      <span class="shield">🛡️</span>
+      <span class="addr-text" id="b-addrtext">antiokhiakids</span>
+      <span class="addr-search">🔍</span>
+    </button>
+    <button class="starchip" id="b-star" title="Bintangku"><span id="b-avatar" class="chip-ava"></span>⭐<b id="b-starnum">0</b></button>
+  </div>
+
+  <main id="view"></main>
+
+  <nav id="tabbar">
+    <button data-tab="home"><span>🏠</span>Beranda</button>
+    <button data-tab="stories"><span>📖</span>Cerita</button>
+    <button data-tab="studio"><span>🎨</span>Buat</button>
+    <button data-tab="games"><span>🎮</span>Main</button>
+    <button data-tab="bible"><span>🙏</span>Alkitab</button>
+    <button data-tab="rooms"><span>💬</span>Ruang</button>
+    <button data-tab="schedule"><span>📅</span>Jadwal</button>
+    <button data-tab="ayat" style="display:none"><span>📜</span>Ayat Harian</button>
+  </nav>
+
+  <footer id="brand">AntiokhiaKids</footer>
+
+  <!-- kanvas pembuat video: di luar layar (BUKAN display:none — Safari butuh ini agar captureStream tidak hitam) -->
+  <canvas id="vidcanvas" width="1280" height="720" style="position:fixed;left:-10000px;top:0;pointer-events:none"></canvas>
+
+  <script src="data.js"></script>
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

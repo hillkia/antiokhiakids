@@ -1,0 +1,14 @@
+{
+  "name": "AntiokhiaKids",
+  "short_name": "AntiokhiaKids",
+  "description": "Browser cerita Alkitab untuk anak sekolah minggu — cerita, storybook, video, permainan, dan jadwal.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f0ff",
+  "theme_color": "#6c5ce7",
+  "lang": "id",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
